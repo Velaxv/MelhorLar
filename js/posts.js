@@ -50,6 +50,8 @@ const produtos = [
     ],
     score: 9.5,
     destaque: true,
+    ativo: true,
+    reviewUrl: 'philips-walita-airfryer-serie-1000-xl.html',
   },
   {
     id: 2,
@@ -81,6 +83,7 @@ const produtos = [
     ],
     score: 8.9,
     destaque: true,
+    ativo: false,
   },
   {
     id: 3,
@@ -112,6 +115,7 @@ const produtos = [
     ],
     score: 8.7,
     destaque: true,
+    ativo: false,
   },
   {
     id: 4,
@@ -143,6 +147,7 @@ const produtos = [
     ],
     score: 8.4,
     destaque: false,
+    ativo: false,
   },
   {
     id: 5,
@@ -174,6 +179,7 @@ const produtos = [
     ],
     score: 8.6,
     destaque: false,
+    ativo: false,
   },
   {
     id: 6,
@@ -205,19 +211,18 @@ const produtos = [
     ],
     score: 9.0,
     destaque: true,
+    ativo: false,
   },
 ];
 
 // Categorias da página de categorias (mais detalhadas)
 const categoriasCompletas = [
-  { id: 'eletrodomesticos', nome: 'Eletrodomésticos', emoji: '⚡', count: 24, desc: 'Air fryer, micro-ondas, geladeiras e mais' },
-  { id: 'cozinha',          nome: 'Cozinha',           emoji: '🍳', count: 18, desc: 'Panelas, utensílios, organizadores e gadgets' },
-  { id: 'organizacao',      nome: 'Organização',       emoji: '📦', count: 15, desc: 'Caixas, prateleiras e sistemas de organização' },
-  { id: 'iluminacao',       nome: 'Iluminação',        emoji: '💡', count: 12, desc: 'LEDs, luminárias, fitas de luz e muito mais' },
-  { id: 'limpeza',          nome: 'Limpeza',           emoji: '🧹', count: 20, desc: 'Aspiradores, esfregões, produtos e robôs' },
-  { id: 'conforto',         nome: 'Conforto',          emoji: '🛋️', count: 16, desc: 'Travesseiros, purificadores de ar, ventiladores' },
-  { id: 'banheiro',         nome: 'Banheiro',          emoji: '🚿', count: 10, desc: 'Toalhas, porta-tudo, acessórios e duchas' },
-  { id: 'quarto',           nome: 'Quarto',            emoji: '🛏️', count: 14, desc: 'Roupas de cama, luminárias e acessórios' },
+  { id: 'eletrodomesticos', nome: 'Eletrodomésticos', emoji: '⚡', count: 1, desc: 'Airfryer, cafeteiras, aspiradores e muito mais' },
+  { id: 'cozinha',          nome: 'Cozinha',           emoji: '🍳', count: 0, desc: 'Panelas, utensílios, organizadores e gadgets' },
+  { id: 'organizacao',      nome: 'Organização',       emoji: '📦', count: 0, desc: 'Caixas, prateleiras e sistemas de organização' },
+  { id: 'iluminacao',       nome: 'Iluminação',        emoji: '💡', count: 0, desc: 'LEDs, luminárias, fitas de luz e muito mais' },
+  { id: 'limpeza',          nome: 'Limpeza',           emoji: '🧹', count: 0, desc: 'Aspiradores, esfregões, produtos e robôs' },
+  { id: 'conforto',         nome: 'Conforto',          emoji: '🛋️', count: 0, desc: 'Travesseiros, purificadores de ar, ventiladores' },
 ];
 
 // Helpers
@@ -244,6 +249,20 @@ function buildCard(produto) {
     })
     .join('');
 
+  // Lógica de botões reais vs "Em breve"
+  const renderCTA = (plataforma, url, label, btnClass) => {
+    if (!url || url.includes('COLE_SEU_LINK')) {
+      return `<span class="btn-cta btn-disabled" style="background:var(--bg-alt);color:var(--text-3);border:1px solid var(--border);cursor:default;opacity:0.75">${label} — Em breve</span>`;
+    }
+    return `<a href="${url}" target="_blank" rel="noopener sponsored" class="btn-cta ${btnClass}">
+              ${label}
+            </a>`;
+  };
+
+  const reviewBtnHTML = produto.reviewUrl 
+    ? `<a href="${produto.reviewUrl}" class="btn-cta" style="background:var(--bg-alt);color:var(--text);border:1.5px solid var(--border);margin-bottom:var(--s2);text-align:center;font-weight:700">📖 Ler Review Completa</a>`
+    : '';
+
   return `
     <article class="product-card fade-up" id="produto-${produto.id}">
       <div class="card-img">
@@ -264,15 +283,10 @@ function buildCard(produto) {
           <span class="price-val">${formatPrice(produto.preco.min, produto.preco.max)}</span>
         </div>
         <div class="card-ctas">
-          <a href="${produto.plataformas.amazon}" target="_blank" rel="noopener sponsored" class="btn-cta btn-amazon" id="btn-amazon-${produto.id}">
-            🛒 Ver na Amazon
-          </a>
-          <a href="${produto.plataformas.shopee}" target="_blank" rel="noopener sponsored" class="btn-cta btn-shopee" id="btn-shopee-${produto.id}">
-            🛍️ Ver na Shopee
-          </a>
-          <a href="${produto.plataformas.mercadolivre}" target="_blank" rel="noopener sponsored" class="btn-cta btn-ml" id="btn-ml-${produto.id}">
-            🟡 Ver no Mercado Livre
-          </a>
+          ${reviewBtnHTML}
+          ${renderCTA('amazon', produto.plataformas.amazon, '🛒 Ver na Amazon', 'btn-amazon')}
+          ${renderCTA('shopee', produto.plataformas.shopee, '🛍️ Ver na Shopee', 'btn-shopee')}
+          ${renderCTA('mercadolivre', produto.plataformas.mercadolivre, '🟡 Ver no Mercado Livre', 'btn-ml')}
         </div>
       </div>
     </article>`;

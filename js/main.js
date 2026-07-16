@@ -63,6 +63,9 @@ document.addEventListener('DOMContentLoaded', () => {
   // ─── RENDERIZAR PRODUTOS ─────────────────────────────────────────
   const grid = document.getElementById('products-grid');
   if (grid && typeof produtos !== 'undefined') {
+    // Filtramos apenas os produtos ativos
+    const produtosAtivos = produtos.filter(p => p.ativo === true);
+
     const renderGrid = (lista) => {
       grid.innerHTML = lista.length
         ? lista.map(buildCard).join('')
@@ -70,7 +73,7 @@ document.addEventListener('DOMContentLoaded', () => {
              Nenhum produto encontrado nesta categoria ainda. Em breve!
            </p>`;
     };
-    renderGrid(produtos);
+    renderGrid(produtosAtivos);
 
     // ─── FILTROS POR CATEGORIA ───────────────────────────────────
     const pills = document.querySelectorAll('.cat-pill');
@@ -81,8 +84,8 @@ document.addEventListener('DOMContentLoaded', () => {
 
         const catId = pill.dataset.cat;
         const lista = catId === 'todos'
-          ? produtos
-          : produtos.filter(p => p.categoria === catId);
+          ? produtosAtivos
+          : produtosAtivos.filter(p => p.categoria === catId);
 
         renderGrid(lista);
 
