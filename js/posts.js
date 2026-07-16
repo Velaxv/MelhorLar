@@ -34,7 +34,7 @@ const produtos = [
     numAvaliacoes: 1899,
     preco: { min: 370, max: 450 },
     badges: ['Mais Vendido', 'Escolha da Amazon'],
-    amazon: `https://www.amazon.com.br/dp/B0D98VXWXB?tag=${AMAZON_TAG}`,
+    amazon: 'https://link.amazon/B02oClyl8',
     pros: [
       'Capacidade XL de 6,2L — ideal para famílias',
       'Tecnologia RapidAir: resultado mais crocante',
