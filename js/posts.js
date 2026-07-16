@@ -35,7 +35,7 @@ const produtos = [
     plataformas: {
       amazon:       'https://link.amazon/A02KzRtfZ',
       shopee:       'COLE_SEU_LINK_SHOPEE_AQUI',
-      mercadolivre: 'COLE_SEU_LINK_ML_AQUI',
+      mercadolivre: 'https://meli.la/1YL4fTX',
     },
     pros: [
       'Capacidade XL de 6,2L — ideal para famílias',
