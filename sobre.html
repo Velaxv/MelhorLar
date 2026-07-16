@@ -3,61 +3,21 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Sobre o MelhorLar — Reviews Honestos de Produtos para Casa</title>
-  <meta name="description" content="Saiba quem somos, como fazemos nossas avaliações e nossa política de links de afiliado. Transparência total para nossos leitores.">
+  <title>Sobre o MelhorLar — Transparência e método</title>
+  <meta name="description" content="Conheça o MelhorLar: como avaliamos produtos para casa, política de afiliados Amazon e compromisso com reviews honestos.">
   <link rel="canonical" href="https://velaxv.github.io/MelhorLar/sobre.html">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏠</text></svg>">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Sora:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css">
-  <style>
-    .mission-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: var(--s6);
-      margin-top: var(--s10);
-    }
-    .mission-card {
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      border-radius: var(--r-xl);
-      padding: var(--s8);
-      text-align: center;
-    }
-    .mission-icon { font-size: 2.5rem; margin-bottom: var(--s4); }
-    .mission-card h3 { margin-bottom: var(--s3); font-size: 1rem; }
-    .mission-card p  { font-size: .875rem; color: var(--text-2); line-height: 1.7; }
-    .contact-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: var(--s8);
-      margin-top: var(--s8);
-    }
-    .contact-card {
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      border-radius: var(--r-xl);
-      padding: var(--s8);
-    }
-    .contact-card h3 { margin-bottom: var(--s4); font-size: 1.05rem; }
-    .contact-card p  { font-size: .875rem; color: var(--text-2); line-height: 1.7; }
-    .contact-card a  { color: var(--primary); text-decoration: underline; }
-    @media (max-width: 720px) {
-      .mission-grid  { grid-template-columns: 1fr; }
-      .contact-grid  { grid-template-columns: 1fr; }
-      .about-grid    { grid-template-columns: 1fr; }
-    }
-  </style>
 </head>
 <body>
 
-  <!-- Disclosure -->
   <div class="disclosure-strip" role="note">
-    <p>🔗 Este site contém <a href="#disclosure">links de afiliado</a> — comprando por aqui você não paga a mais e ainda nos ajuda! ❤️</p>
+    <p>Este site contém <a href="#disclosure">links de afiliado da Amazon</a>. Você não paga a mais — e nos ajuda a manter o conteúdo gratuito.</p>
   </div>
 
-  <!-- Navbar -->
   <header>
     <nav class="navbar" id="navbar" role="navigation" aria-label="Navegação principal">
       <div class="container">
@@ -66,12 +26,13 @@
           <span class="logo-text">Melhor<span>Lar</span></span>
         </a>
         <ul class="nav-links" role="list">
-          <li><a href="index.html"      class="nav-link">Início</a></li>
+          <li><a href="index.html" class="nav-link">Início</a></li>
           <li><a href="categorias.html" class="nav-link">Categorias</a></li>
-          <li><a href="index.html#melhores" class="nav-link">Mais Vendidos</a></li>
-          <li><a href="sobre.html"      class="nav-link">Sobre</a></li>
+          <li><a href="index.html#melhores" class="nav-link">Reviews</a></li>
+          <li><a href="sobre.html" class="nav-link">Sobre</a></li>
         </ul>
         <div class="nav-actions">
+          <a href="index.html#melhores" class="btn-nav-cta">Ver reviews</a>
           <button class="hamburger" id="hamburger" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobile-menu">
             <span></span><span></span><span></span>
           </button>
@@ -79,134 +40,127 @@
       </div>
     </nav>
     <div id="mobile-menu" class="mobile-menu" role="menu">
-      <a href="index.html"      class="nav-link" role="menuitem">🏠 Início</a>
-      <a href="categorias.html" class="nav-link" role="menuitem">📂 Categorias</a>
-      <a href="index.html#melhores" class="nav-link" role="menuitem">⭐ Mais Vendidos</a>
-      <a href="sobre.html"      class="nav-link" role="menuitem">ℹ️ Sobre</a>
+      <a href="index.html" class="nav-link" role="menuitem">Início</a>
+      <a href="categorias.html" class="nav-link" role="menuitem">Categorias</a>
+      <a href="index.html#melhores" class="nav-link" role="menuitem">Reviews</a>
+      <a href="sobre.html" class="nav-link" role="menuitem">Sobre</a>
     </div>
   </header>
 
   <main>
 
-    <!-- Page Hero -->
     <section class="page-hero" aria-labelledby="about-page-title">
       <div class="container">
-        <span class="label">Transparência total</span>
+        <span class="label">Transparência</span>
         <h1 id="about-page-title">Sobre o MelhorLar</h1>
-        <p>Somos uma equipe apaixonada por transformar lares. Nossa missão é ajudar famílias brasileiras a comprar melhor, gastando menos.</p>
+        <p>Ajudamos famílias brasileiras a comprar produtos para casa com informação clara — sem hype e sem pressão.</p>
       </div>
     </section>
 
-    <!-- Quem somos -->
     <section class="about-section" aria-labelledby="quem-somos-title">
       <div class="container">
         <div class="about-grid">
           <div class="about-text">
-            <span class="label" style="margin-bottom:var(--s3);display:block">Nossa história</span>
-            <h2 id="quem-somos-title">Por que criamos o MelhorLar?</h2>
-            <p>Tudo começou com uma frustração: comprar um produto pela metade do preço na internet e descobrir que era péssimo. Ou pagar caro achando que seria melhor, e se decepcionar.</p>
-            <p>Criamos o MelhorLar para resolver isso. Pesquisamos, comparamos e avaliamos produtos de casa com critérios claros: qualidade real, custo-benefício honesto e experiência de uso no dia a dia.</p>
-            <p>Não somos loja, não vendemos nada diretamente. Somos um guia de compras independente que ganha uma pequena comissão quando você compra pelos nossos links — sem custo adicional para você.</p>
+            <span class="label" style="margin-bottom:var(--s3)">Nossa história</span>
+            <h2 id="quem-somos-title">Por que o MelhorLar existe</h2>
+            <p>Comprar online deveria ser simples. Na prática, é fácil se perder em avaliações falsas, anúncios agressivos e “melhores do ano” que mudam a cada semana.</p>
+            <p>Criamos o MelhorLar para filtrar o ruído: pesquisamos, comparamos e publicamos reviews com prós, contras e um veredicto objetivo.</p>
+            <p>Não somos loja. Não vendemos o produto. Indicamos opções que valem a pena e, quando você compra pela Amazon através dos nossos links, recebemos uma comissão pequena — sem custo extra para você.</p>
           </div>
-          <div class="about-icon" aria-hidden="true">🏠</div>
+          <div class="about-visual">
+            <div class="about-visual-icon" aria-hidden="true">🏠</div>
+            <h3>Guia de compras, não vitrine</h3>
+            <p>Priorizamos clareza e confiança. Se um produto for mediano ou ruim, dizemos isso com a mesma franqueza.</p>
+          </div>
         </div>
 
-        <!-- Missão, Visão, Valores -->
         <div class="mission-grid">
-          <div class="mission-card" id="card-missao">
-            <div class="mission-icon" aria-hidden="true">🎯</div>
+          <div class="mission-card">
+            <div class="mission-icon" aria-hidden="true">◎</div>
             <h3>Missão</h3>
-            <p>Ajudar famílias brasileiras a fazer as melhores compras para casa, com informação de qualidade e reviews honestos.</p>
+            <p>Ajudar você a acertar na compra de produtos para casa, com critérios claros e linguagem direta.</p>
           </div>
-          <div class="mission-card" id="card-visao">
-            <div class="mission-icon" aria-hidden="true">🔭</div>
+          <div class="mission-card">
+            <div class="mission-icon" aria-hidden="true">◈</div>
             <h3>Visão</h3>
-            <p>Ser a referência #1 em reviews de produtos para casa no Brasil, com conteúdo que as pessoas realmente confiam.</p>
+            <p>Ser um guia confiável para decisões do dia a dia — da cozinha à limpeza — com conteúdo que respeita o leitor.</p>
           </div>
-          <div class="mission-card" id="card-valores">
-            <div class="mission-icon" aria-hidden="true">💎</div>
+          <div class="mission-card">
+            <div class="mission-icon" aria-hidden="true">✦</div>
             <h3>Valores</h3>
-            <p>Honestidade acima de tudo. Não promovemos produtos ruins. Nossas avaliações são baseadas em pesquisa real e feedback de usuários.</p>
+            <p>Honestidade, transparência de afiliados e foco em custo-benefício real, não em comissão máxima.</p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Como avaliamos -->
-    <section style="background:var(--bg-alt);border-top:1px solid var(--border);border-bottom:1px solid var(--border);padding:var(--s12) 0" aria-labelledby="como-aval-title">
+    <section class="method-section" aria-labelledby="como-aval-title">
       <div class="container">
-        <div class="text-center" style="margin-bottom:var(--s10)">
+        <div class="text-center" style="margin-bottom:var(--s10);max-width:560px;margin-left:auto;margin-right:auto">
           <span class="label">Metodologia</span>
-          <h2 id="como-aval-title" style="margin-top:var(--s3)">Como fazemos nossas avaliações?</h2>
+          <h2 id="como-aval-title" style="margin-top:var(--s3)">Como avaliamos</h2>
         </div>
-        <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:var(--s6)">
-          <div class="mission-card" id="aval-step-1">
-            <div class="mission-icon">🔍</div>
-            <h3>1. Pesquisa</h3>
-            <p>Coletamos dados de milhares de avaliações reais de usuários nas 3 plataformas antes de escrever qualquer linha.</p>
-          </div>
-          <div class="mission-card" id="aval-step-2">
-            <div class="mission-icon">📊</div>
-            <h3>2. Análise</h3>
-            <p>Cruzamos preço, qualidade, durabilidade, assistência técnica e custo de manutenção para criar nossa nota.</p>
-          </div>
-          <div class="mission-card" id="aval-step-3">
-            <div class="mission-icon">⚖️</div>
-            <h3>3. Comparação</h3>
-            <p>Sempre comparamos com alternativas similares para que você saiba se realmente vale a pena ou há opção melhor.</p>
-          </div>
-          <div class="mission-card" id="aval-step-4">
-            <div class="mission-icon">✅</div>
-            <h3>4. Veredicto</h3>
-            <p>Damos uma nota de 0 a 10 e um veredicto claro: "recomendamos", "recomendamos com ressalvas" ou "não recomendamos".</p>
-          </div>
+        <div class="method-grid">
+          <article class="method-card">
+            <p class="method-num">01</p>
+            <h3>Pesquisa</h3>
+            <p>Coletamos avaliações verificadas na Amazon e cruzamos com especificações oficiais e reclamações recorrentes.</p>
+          </article>
+          <article class="method-card">
+            <p class="method-num">02</p>
+            <h3>Comparação</h3>
+            <p>Comparamos com alternativas na mesma faixa de preço para responder: “vale mais a pena que o concorrente?”</p>
+          </article>
+          <article class="method-card">
+            <p class="method-num">03</p>
+            <h3>Veredicto</h3>
+            <p>Nota de 0 a 10 e posição clara: recomendamos, recomendamos com ressalvas, ou não recomendamos.</p>
+          </article>
         </div>
       </div>
     </section>
 
-    <!-- Disclosure de Afiliado -->
     <section id="disclosure" style="padding:var(--s12) 0" aria-labelledby="disclosure-title">
-      <div class="container" style="max-width:780px">
-        <span class="label" style="margin-bottom:var(--s3);display:block">Transparência</span>
-        <h2 id="disclosure-title">Política de Links de Afiliado</h2>
+      <div class="container" style="max-width:720px">
+        <span class="label" style="margin-bottom:var(--s3)">Legal</span>
+        <h2 id="disclosure-title">Política de links de afiliado</h2>
 
-        <div class="disclosure-card" style="margin-top:var(--s8)">
-          <h3>🔗 O que são links de afiliado?</h3>
-          <p>Quando você clica em um link do MelhorLar e realiza uma compra na Amazon, Shopee ou Mercado Livre, podemos receber uma pequena comissão da plataforma. <strong>Você não paga nada a mais por isso</strong> — o preço é exatamente o mesmo que você pagaria entrando diretamente no site.</p>
+        <div class="disclosure-card highlight" style="margin-top:var(--s8)">
+          <h3>O que são links de afiliado?</h3>
+          <p>Quando você clica em um link do MelhorLar e compra na <strong>Amazon</strong>, podemos receber uma comissão pelo programa Amazon Associates. <strong>O preço para você é o mesmo</strong> de quem acessa a loja diretamente.</p>
         </div>
 
-        <div class="disclosure-card" style="margin-top:var(--s4)">
-          <h3>🛡️ Isso afeta nossas avaliações?</h3>
-          <p><strong>Não.</strong> Nosso compromisso é com você, leitor. Só recomendamos produtos que acreditamos genuinamente serem bons. Se um produto for ruim, diremos isso claramente — mesmo que a comissão seja alta. Nossa credibilidade vale mais do que qualquer comissão.</p>
+        <div class="disclosure-card">
+          <h3>Isso muda nossas avaliações?</h3>
+          <p><strong>Não.</strong> Só recomendamos o que consideramos bom de verdade. Produto ruim continua ruim — comissão alta não muda o veredicto. Nossa credibilidade vale mais que qualquer clique.</p>
         </div>
 
-        <div class="disclosure-card" style="margin-top:var(--s4)">
-          <h3>⚖️ Base legal (CONAR e FTC)</h3>
-          <p>Este site está em conformidade com as diretrizes do CONAR (Conselho Nacional de Autorregulamentação Publicitária) e da FTC (Federal Trade Commission) sobre publicidade e marketing de afiliados. Todo conteúdo patrocinado ou link de afiliado é claramente sinalizado.</p>
+        <div class="disclosure-card">
+          <h3>Por enquanto: só Amazon</h3>
+          <p>Hoje publicamos links exclusivamente da Amazon. Se no futuro incluirmos outras plataformas, avisaremos com clareza e manteremos o mesmo padrão de disclosure.</p>
         </div>
 
-        <div class="disclosure-card" style="margin-top:var(--s4)" id="privacidade">
-          <h3>🔒 Privacidade</h3>
-          <p>Não vendemos seus dados. Ao se inscrever na newsletter, usamos seu e-mail apenas para enviar conteúdo relevante sobre produtos para casa. Você pode cancelar a inscrição a qualquer momento. Podemos usar cookies de análise (Google Analytics) para entender como melhorar o site.</p>
+        <div class="disclosure-card" id="privacidade">
+          <h3>Privacidade</h3>
+          <p>Não vendemos seus dados. Se você se inscrever na newsletter, usamos o e-mail apenas para conteúdo do MelhorLar. Podemos usar cookies de análise para melhorar o site.</p>
         </div>
       </div>
     </section>
 
-    <!-- Contato -->
     <section id="contato" style="background:var(--bg-alt);border-top:1px solid var(--border);padding:var(--s12) 0" aria-labelledby="contato-title">
-      <div class="container" style="max-width:780px">
-        <span class="label" style="margin-bottom:var(--s3);display:block">Fale conosco</span>
-        <h2 id="contato-title">Entre em contato</h2>
+      <div class="container" style="max-width:720px">
+        <span class="label" style="margin-bottom:var(--s3)">Contato</span>
+        <h2 id="contato-title">Fale conosco</h2>
         <div class="contact-grid">
-          <div class="contact-card" id="contact-editorial">
-            <h3>📝 Editorial</h3>
-            <p>Quer sugerir um produto para avaliarmos? Encontrou algum erro em nossos reviews? Entre em contato:</p>
-            <p style="margin-top:var(--s4)"><a href="mailto:editorial@melhorlar.com.br" id="link-email-editorial">editorial@melhorlar.com.br</a></p>
+          <div class="contact-card">
+            <h3>Editorial</h3>
+            <p>Sugestão de produto, erro em review ou feedback de leitor:</p>
+            <p style="margin-top:var(--s4)"><a href="mailto:editorial@melhorlar.com.br">editorial@melhorlar.com.br</a></p>
           </div>
-          <div class="contact-card" id="contact-comercial">
-            <h3>💼 Comercial</h3>
-            <p>Fabricante ou lojista e quer que seu produto seja avaliado pelo MelhorLar? Saiba que nossas avaliações são sempre independentes:</p>
-            <p style="margin-top:var(--s4)"><a href="mailto:comercial@melhorlar.com.br" id="link-email-comercial">comercial@melhorlar.com.br</a></p>
+          <div class="contact-card">
+            <h3>Comercial</h3>
+            <p>Marcas e parceiros: avaliações continuam independentes, sempre.</p>
+            <p style="margin-top:var(--s4)"><a href="mailto:comercial@melhorlar.com.br">comercial@melhorlar.com.br</a></p>
           </div>
         </div>
       </div>
@@ -214,7 +168,6 @@
 
   </main>
 
-  <!-- Footer -->
   <footer class="footer" role="contentinfo">
     <div class="container">
       <div class="footer-grid">
@@ -223,37 +176,37 @@
             <div class="logo-icon" aria-hidden="true">🏠</div>
             <span class="logo-text">Melhor<span>Lar</span></span>
           </a>
-          <p>Reviews honestos dos melhores produtos para casa — Amazon, Shopee e Mercado Livre.</p>
+          <p>Guia de compras para o lar com reviews honestos e links da Amazon Associates.</p>
         </div>
         <div>
           <p class="footer-heading">Navegação</p>
           <ul class="footer-links">
-            <li><a href="index.html"      class="footer-link">Início</a></li>
+            <li><a href="index.html" class="footer-link">Início</a></li>
             <li><a href="categorias.html" class="footer-link">Categorias</a></li>
-            <li><a href="sobre.html"      class="footer-link">Sobre nós</a></li>
+            <li><a href="sobre.html" class="footer-link">Sobre</a></li>
           </ul>
         </div>
         <div>
           <p class="footer-heading">Categorias</p>
           <ul class="footer-links">
             <li><a href="index.html?cat=eletrodomesticos" class="footer-link">Eletrodomésticos</a></li>
-            <li><a href="index.html?cat=cozinha"          class="footer-link">Cozinha</a></li>
-            <li><a href="index.html?cat=limpeza"          class="footer-link">Limpeza</a></li>
+            <li><a href="index.html?cat=cozinha" class="footer-link">Cozinha</a></li>
+            <li><a href="index.html?cat=limpeza" class="footer-link">Limpeza</a></li>
           </ul>
         </div>
         <div>
           <p class="footer-heading">Legal</p>
           <ul class="footer-links">
-            <li><a href="#disclosure"  class="footer-link">Política de Afiliados</a></li>
+            <li><a href="#disclosure" class="footer-link">Política de afiliados</a></li>
             <li><a href="#privacidade" class="footer-link">Privacidade</a></li>
-            <li><a href="#contato"     class="footer-link">Contato</a></li>
+            <li><a href="#contato" class="footer-link">Contato</a></li>
           </ul>
         </div>
       </div>
       <div class="footer-hr"></div>
       <div class="footer-bottom">
-        <p class="footer-copy">© 2025 MelhorLar. Todos os direitos reservados.</p>
-        <p class="footer-disclosure">🔗 Links de afiliado: podemos receber comissões por compras realizadas através dos nossos links, sem custo para você.</p>
+        <p class="footer-copy">© 2026 MelhorLar. Todos os direitos reservados.</p>
+        <p class="footer-disclosure">Como participante do Amazon Associates, podemos receber comissão por compras elegíveis feitas pelos nossos links, sem custo adicional para você.</p>
       </div>
     </div>
   </footer>
