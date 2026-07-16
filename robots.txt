@@ -1,0 +1,8 @@
+# MelhorLar — https://velaxv.github.io/MelhorLar/
+User-agent: *
+Allow: /
+
+# Template interno (não precisa indexar)
+Disallow: /post-template.html
+
+Sitemap: https://velaxv.github.io/MelhorLar/sitemap.xml
