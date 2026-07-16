@@ -16,7 +16,7 @@ window.MELHORLAR_CONFIG = {
    * Como obter: https://analytics.google.com → Admin → Fluxos de dados → Web
    * Exemplo: 'G-ABC123XYZ'
    */
-  gaMeasurementId: '',
+  gaMeasurementId: 'G-M5K3CQ7P20',
 
   /** Registrar cliques em links da Amazon como eventos no GA4 */
   trackAmazonClicks: true,
