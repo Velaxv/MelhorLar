@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Categorias de Produtos para Casa — MelhorLar</title>
+  <meta name="description" content="Explore todas as categorias de produtos para casa: eletrodomésticos, cozinha, organização, iluminação, limpeza e muito mais. Reviews e comparativos completos.">
+  <link rel="canonical" href="https://melhorlar.com.br/categorias.html">
+  <meta property="og:title"       content="Categorias — MelhorLar">
+  <meta property="og:description" content="Navegue por todas as categorias de produtos para casa com reviews honestos.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏠</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Sora:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- Disclosure -->
+  <div class="disclosure-strip" role="note">
+    <p>🔗 Este site contém <a href="sobre.html#disclosure">links de afiliado</a> — comprando por aqui você não paga a mais e ainda nos ajuda! ❤️</p>
+  </div>
+
+  <!-- Navbar -->
+  <header>
+    <nav class="navbar" id="navbar" role="navigation" aria-label="Navegação principal">
+      <div class="container">
+        <a href="index.html" class="nav-logo" aria-label="MelhorLar — Página inicial">
+          <div class="logo-icon" aria-hidden="true">🏠</div>
+          <span class="logo-text">Melhor<span>Lar</span></span>
+        </a>
+        <ul class="nav-links" role="list">
+          <li><a href="index.html"      class="nav-link">Início</a></li>
+          <li><a href="categorias.html" class="nav-link">Categorias</a></li>
+          <li><a href="index.html#melhores" class="nav-link">Mais Vendidos</a></li>
+          <li><a href="sobre.html"      class="nav-link">Sobre</a></li>
+        </ul>
+        <div class="nav-actions">
+          <button class="hamburger" id="hamburger" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobile-menu">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+    </nav>
+    <div id="mobile-menu" class="mobile-menu" role="menu">
+      <a href="index.html"      class="nav-link" role="menuitem">🏠 Início</a>
+      <a href="categorias.html" class="nav-link" role="menuitem">📂 Categorias</a>
+      <a href="index.html#melhores" class="nav-link" role="menuitem">⭐ Mais Vendidos</a>
+      <a href="sobre.html"      class="nav-link" role="menuitem">ℹ️ Sobre</a>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- Page Hero -->
+    <section class="page-hero" aria-labelledby="cat-page-title">
+      <div class="container">
+        <span class="label">Explorar</span>
+        <h1 id="cat-page-title">Todas as Categorias</h1>
+        <p>Navegue por área da casa e encontre exatamente o que você precisa, com reviews honestos e os melhores preços comparados.</p>
+      </div>
+    </section>
+
+    <!-- Categories Grid -->
+    <section class="categories-section" aria-labelledby="cat-grid-title">
+      <div class="container">
+        <div class="sec-header">
+          <div class="sec-header-text">
+            <span class="label">8 categorias disponíveis</span>
+            <h2 id="cat-grid-title">Escolha uma área da casa</h2>
+          </div>
+          <a href="index.html" class="btn-link" id="btn-ver-todos-cat">← Voltar ao início</a>
+        </div>
+
+        <!-- Populado pelo JS -->
+        <div class="categories-grid" id="categories-grid" role="list" aria-label="Categorias de produtos">
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter" aria-labelledby="newsletter-cat-title">
+      <div class="container">
+        <div class="newsletter-inner">
+          <h2 id="newsletter-cat-title">Quer ser notificado de novos reviews?</h2>
+          <p>Cadastre seu e-mail e enviaremos semanalmente os melhores produtos e promoções para o seu lar.</p>
+          <form class="newsletter-form" id="newsletter-form" aria-label="Formulário de newsletter">
+            <label for="newsletter-email-cat" class="sr-only">Seu e-mail</label>
+            <input type="email" id="newsletter-email-cat" placeholder="seu@email.com.br" required autocomplete="email">
+            <button type="submit" id="btn-newsletter-cat">Quero receber!</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="nav-logo">
+            <div class="logo-icon" aria-hidden="true">🏠</div>
+            <span class="logo-text">Melhor<span>Lar</span></span>
+          </a>
+          <p>Reviews honestos dos melhores produtos para casa — Amazon, Shopee e Mercado Livre.</p>
+        </div>
+        <div>
+          <p class="footer-heading">Navegação</p>
+          <ul class="footer-links">
+            <li><a href="index.html"      class="footer-link">Início</a></li>
+            <li><a href="categorias.html" class="footer-link">Categorias</a></li>
+            <li><a href="sobre.html"      class="footer-link">Sobre nós</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer-heading">Categorias</p>
+          <ul class="footer-links">
+            <li><a href="index.html?cat=eletrodomesticos" class="footer-link">Eletrodomésticos</a></li>
+            <li><a href="index.html?cat=cozinha"          class="footer-link">Cozinha</a></li>
+            <li><a href="index.html?cat=limpeza"          class="footer-link">Limpeza</a></li>
+            <li><a href="index.html?cat=organizacao"      class="footer-link">Organização</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer-heading">Legal</p>
+          <ul class="footer-links">
+            <li><a href="sobre.html#disclosure"  class="footer-link">Política de Afiliados</a></li>
+            <li><a href="sobre.html#privacidade" class="footer-link">Privacidade</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-hr"></div>
+      <div class="footer-bottom">
+        <p class="footer-copy">© 2025 MelhorLar. Todos os direitos reservados.</p>
+        <p class="footer-disclosure">🔗 Links de afiliado: podemos receber comissões por compras realizadas através dos nossos links, sem custo para você.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/posts.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
